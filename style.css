@@ -1,0 +1,133 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0b0b0b;
+    font-family:'Poppins',sans-serif;
+    color:#fff;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+}
+
+/* Header */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:60px;
+}
+
+.logo{
+    font-size:26px;
+    color:#f6a43b;
+    font-weight:600;
+}
+
+nav a{
+    text-decoration:none;
+    color:#d9d9d9;
+    margin:0 18px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#f6a43b;
+}
+
+.menu-btn{
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* Heading */
+
+.heading{
+    text-align:center;
+    font-family:'Cormorant Garamond',serif;
+    font-size:70px;
+    margin-bottom:50px;
+}
+
+/* Cards */
+
+.cards{
+    display:flex;
+    justify-content:space-between;
+    gap:25px;
+}
+
+.card{
+    width:24%;
+    background:#171717;
+    border:1px solid #2d2d2d;
+    border-radius:25px;
+    padding:25px;
+    text-align:center;
+    position:relative;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border-color:#ff9f1a;
+    box-shadow:0 0 30px rgba(255,150,0,.3);
+}
+
+.active{
+    border:2px solid #ff9f1a;
+}
+
+/* Badge */
+
+.badge{
+    position:absolute;
+    top:18px;
+    left:18px;
+
+    background:#2a1d0c;
+    color:#ffb347;
+
+    padding:6px 14px;
+    border-radius:20px;
+
+    font-size:13px;
+}
+
+.new{
+    background:#30230b;
+}
+
+/* Drink Images */
+
+.card img{
+    width:180px;
+    height:280px;
+    object-fit:contain;
+    margin-top:20px;
+}
+
+/* Text */
+
+.card h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:34px;
+    margin-top:20px;
+}
+
+.card p{
+    color:#bdbdbd;
+    margin:10px 0 18px;
+}
+
+.card h3{
+    color:#f6a43b;
+    font-size:30px;
+}
